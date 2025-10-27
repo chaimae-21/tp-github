@@ -1,1 +1,2 @@
-<php? echo"bn chaimae ">
+<php? echo"bn chaimae "
+?>
